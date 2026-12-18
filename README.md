@@ -1,4 +1,4 @@
-# Edit Decision Map
+# Edit Decision Map by Hanzla
 
 Build a source-timed edit decision list for local footage before cutting it.
 
