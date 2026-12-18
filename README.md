@@ -1,6 +1,6 @@
 # Edit Decision Map by Hanzla
 
-Build a source-timed edit decision list for local footage before cutting it.
+Build a timecoded edit decision list from source footage, then plan exports for different formats.
 
 Created by **Hanzla Madni**, Creative Director. [@hunny46](https://github.com/hunny46)
 
@@ -11,3 +11,7 @@ Clone this repository or download its ZIP. Copy the folder into your Codex skill
 ## Companion workflow
 
 [Video Delivery Qc](video-delivery-qc.md)
+
+## Example
+
+`A03 00:12–00:16 → timeline 00:04–00:08`. Hold the reaction through the end of the line.
